@@ -48,6 +48,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     localStorage.setItem(STORAGE_KEY, lang)
+    document.documentElement.lang = lang
   }, [lang])
 
   const value = useMemo(

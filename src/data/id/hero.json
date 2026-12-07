@@ -4,7 +4,7 @@
     "eyebrow": "Tersedia untuk proyek baru",
     "title": "Halo!",
     "name": "Fatan",
-    "lead": "Developer kreatif yang mengubah ide-ide berani menjadi antarmuka ceria nan pastel — dengan sedikit sihir 3D."
+    "lead": "Developer kreatif yang mengubah ide-ide berani menjadi antarmuka ceria nan pastel, dengan sedikit sihir 3D."
   },
   "buttons": [
     { "label": "Lihat karyaku", "href": "#projects", "className": "btn btn--ink" },
@@ -14,10 +14,5 @@
     { "label": "Frontend Dev", "className": "hero__sticker card--peach" },
     { "label": "UI/UX", "className": "hero__sticker hero__sticker--back card--mint" }
   ],
-  "stats": [
-    { "value": "3+", "label": "tahun berkarya" },
-    { "value": "30", "label": "proyek selesai" },
-    { "value": "12", "label": "klien senang" },
-    { "value": "∞", "label": "pikiran penasaran" }
-  ]
+  "stats": []
 }

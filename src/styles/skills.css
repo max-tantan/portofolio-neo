@@ -13,6 +13,12 @@
   transition: box-shadow 0.12s ease;
 }
 
+@media (min-width: 720px) {
+  .skills__card--lead {
+    grid-column: span 2;
+  }
+}
+
 .skills__card:hover {
   box-shadow: 9px 9px 0 var(--ink);
 }

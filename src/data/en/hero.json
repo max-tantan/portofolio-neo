@@ -4,7 +4,7 @@
     "eyebrow": "Available for new projects",
     "title": "Hello!",
     "name": "Fatan",
-    "lead": "Creative developer who shapes bold ideas into playful, pastel interfaces — with a pinch of 3D magic."
+    "lead": "Creative developer who shapes bold ideas into playful, pastel interfaces, with a pinch of 3D magic."
   },
   "buttons": [
     { "label": "See my work", "href": "#projects", "className": "btn btn--ink" },
@@ -14,10 +14,5 @@
     { "label": "Frontend Dev", "className": "hero__sticker card--peach" },
     { "label": "UI/UX", "className": "hero__sticker hero__sticker--back card--mint" }
   ],
-  "stats": [
-    { "value": "3+", "label": "years crafting" },
-    { "value": "30", "label": "projects shipped" },
-    { "value": "12", "label": "happy clients" },
-    { "value": "∞", "label": "curious mind" }
-  ]
+  "stats": []
 }

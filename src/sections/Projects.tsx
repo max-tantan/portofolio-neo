@@ -69,7 +69,7 @@ export function Projects() {
                 ))}
               </motion.ul>
               <a className="projects__link" href="#contact">
-                {content.site.ui.caseStudy} <span aria-hidden="true">&Nearr;</span>
+                {content.site.ui.caseStudy}
               </a>
             </div>
           </motion.article>
@@ -108,7 +108,7 @@ export function Projects() {
                   ))}
                 </motion.ul>
                 <a className="projects__link" href="#contact">
-                  {content.site.ui.caseStudy} <span aria-hidden="true">&Nearr;</span>
+                  {content.site.ui.caseStudy}
                 </a>
               </div>
             </motion.article>

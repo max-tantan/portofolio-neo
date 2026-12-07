@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { lazy, Suspense, useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { fadeUp, spring, stagger } from '../lib/motion'
 import { useLanguage } from '../hooks/useLanguage'
 import { LanguageToggle } from './LanguageToggle'
@@ -59,13 +59,32 @@ type SidebarProps = {
 
 export function Sidebar({ active, ready = true }: SidebarProps) {
   const [open, setOpen] = useState(false)
+  const hamburgerRef = useRef<HTMLButtonElement>(null)
+  const closeBtnRef = useRef<HTMLButtonElement>(null)
   const { content } = useLanguage()
   const siteData = content.site
   const NAV = siteData.nav
-  const close = () => setOpen(false)
+  const close = () => {
+    setOpen(false)
+    hamburgerRef.current?.focus()
+  }
 
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : ''
+    if (open) {
+      closeBtnRef.current?.focus()
+      const onKeyDown = (e: KeyboardEvent) => {
+        if (e.key === 'Escape') {
+          setOpen(false)
+          hamburgerRef.current?.focus()
+        }
+      }
+      window.addEventListener('keydown', onKeyDown)
+      return () => {
+        document.body.style.overflow = ''
+        window.removeEventListener('keydown', onKeyDown)
+      }
+    }
     return () => {
       document.body.style.overflow = ''
     }
@@ -123,6 +142,7 @@ export function Sidebar({ active, ready = true }: SidebarProps) {
         <div className="mobile-bar__actions">
           <LanguageToggle compact />
           <button
+            ref={hamburgerRef}
             type="button"
             className="hamburger"
             onClick={() => setOpen((o) => !o)}
@@ -158,6 +178,7 @@ export function Sidebar({ active, ready = true }: SidebarProps) {
               transition={spring}
             >
               <button
+                ref={closeBtnRef}
                 type="button"
                 className="drawer__close"
                 onClick={close}

@@ -1,8 +1,6 @@
 import { motion } from 'framer-motion'
 import { Section, type SectionPattern } from '../components/Section'
 import { fadeUp, pop, spring, stagger, staggerFast } from '../lib/motion'
-import { TiltCard } from '../components/interactions/TiltCard'
-import { CounterButton } from '../components/CounterButton'
 import { useLanguage } from '../hooks/useLanguage'
 import avatarSrc from '../assets/foto/foto.png'
 
@@ -25,7 +23,7 @@ export function About() {
         whileInView="visible"
         viewport={{ once: true, margin: '-60px' }}
       >
-        <TiltCard className="card card--butter about__card" max={3} glare={false}>
+        <div className="card card--butter about__card">
           <motion.div variants={fadeUp}>
             <motion.div
               className="about__avatar pattern-checker"
@@ -38,6 +36,8 @@ export function About() {
                 className="about__avatar-img"
                 src={avatarSrc}
                 alt={about.avatar.alt}
+                width={367}
+                height={426}
                 loading="lazy"
                 decoding="async"
               />
@@ -48,9 +48,9 @@ export function About() {
               </p>
             ))}
           </motion.div>
-        </TiltCard>
+        </div>
 
-        <TiltCard className="card card--mint about__card" max={3} glare={false}>
+        <div className="card card--mint about__card">
           <motion.div variants={fadeUp}>
             <h3 className="about__facts-title">{about.funFactsTitle}</h3>
             <motion.ul
@@ -66,9 +66,8 @@ export function About() {
                 </motion.li>
               ))}
             </motion.ul>
-            <CounterButton />
           </motion.div>
-        </TiltCard>
+        </div>
       </motion.div>
     </Section>
   )

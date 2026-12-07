@@ -10,7 +10,7 @@
     {
       "role": "Team Leader",
       "org": "Competition Projects",
-      "period": "2024 — 2026",
+      "period": "2024 - 2026",
       "color": "card--pink",
       "dot": "bg--pink",
       "points": [
@@ -22,7 +22,7 @@
     {
       "role": "PKL Intern",
       "org": "PT Sampul Kreativ Technology",
-      "period": "2026 — 2027",
+      "period": "2026 - 2027",
       "color": "card--peach",
       "dot": "bg--peach",
       "points": [
@@ -38,19 +38,19 @@
       "color": "card--sky",
       "dot": "bg--sky",
       "points": [
-        "Won 1st place with the StudNow project — a learning forum platform.",
+        "Won 1st place with the StudNow project, a learning forum platform.",
         "Developed the app with SPAJS, Tailwind, and CSS3."
       ]
     },
     {
-      "role": "Quarter Final — Top 26",
+      "role": "Quarter Final - Top 26",
       "org": "JHIC 2026",
       "period": "2026",
       "color": "card--mint",
       "dot": "bg--mint",
       "points": [
-        "Advanced to the Quarter Final — top 26 at JHIC 2026.",
-        "Entered with the Nexxa Ecosystem project — an AI-powered school website and management system."
+        "Advanced to the Quarter Final (top 26) at JHIC 2026.",
+        "Entered with the Nexxa Ecosystem project, an AI-powered school website and management system."
       ]
     },
     {

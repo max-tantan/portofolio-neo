@@ -11,7 +11,9 @@ export type Language = 'en' | 'id'
 
 export type Content = {
   site: typeof enSite
-  hero: typeof enHero
+  hero: Omit<typeof enHero, 'stats'> & {
+    stats: Array<{ value: string; label: string }>
+  }
   about: typeof enAbout
   skills: typeof enSkills
   projects: typeof enProjects

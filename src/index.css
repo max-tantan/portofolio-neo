@@ -4,10 +4,10 @@
   --cream: #fff8f0;
   --pink: #ffc8dd;
   --mint: #a8e6cf;
-  --lavender: #c3b1e1;
+  --lavender: var(--sky);
   --butter: #ffe08a;
   --sky: #a0d2f0;
-  --peach: #ffd8a8;
+  --peach: var(--butter);
   --white: #ffffff;
 
   --border-w: 3px;
@@ -78,6 +78,10 @@ button {
   background: none;
   border: none;
   cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
 }
 
 img,

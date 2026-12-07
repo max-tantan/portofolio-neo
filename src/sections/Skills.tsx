@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion'
 import { Section, type SectionPattern } from '../components/Section'
-import { fadeUp, spring, stagger, staggerFast } from '../lib/motion'
-import { TiltCard } from '../components/interactions/TiltCard'
+import { fadeUp, stagger, staggerFast } from '../lib/motion'
 import { useLanguage } from '../hooks/useLanguage'
 
 export function Skills() {
@@ -24,20 +23,12 @@ export function Skills() {
         viewport={{ once: true, margin: '-60px' }}
       >
         {skillsData.skills.map((skill, i) => (
-          <TiltCard
+          <motion.div
             key={('id' in skill && skill.id) ? String(skill.id) : `${skillsData.section.id}-skill-${i}`}
-            className={`card skills__card ${skill.color}`}
-            max={7}
+            className={`card skills__card ${i === 0 ? 'skills__card--lead' : ''} ${skill.color}`}
+            variants={fadeUp}
           >
-            <motion.div
-              className="skills__inner"
-              variants={fadeUp}
-              whileHover={{
-                y: -5,
-                rotate: i % 2 === 0 ? -0.6 : 0.6,
-                transition: spring,
-              }}
-            >
+            <div className="skills__inner">
               <div className="skills__head">
                 <h3>{skill.name}</h3>
                 <span className="tag tag--ink">
@@ -56,8 +47,8 @@ export function Skills() {
                   </motion.li>
                 ))}
               </motion.ul>
-            </motion.div>
-          </TiltCard>
+            </div>
+          </motion.div>
         ))}
       </motion.div>
     </Section>

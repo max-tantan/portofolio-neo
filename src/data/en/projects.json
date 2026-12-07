@@ -12,8 +12,8 @@
     "color": "card--mint",
     "pattern": "pattern-checker",
     "flag": "Featured project",
-    "award": "JHIC 2026 — Quarter Final",
-    "blurb": "An AI-powered school ecosystem — a school website fused with a complete school management system for students, teachers, and academics.",
+    "award": "JHIC 2026 - Quarter Final",
+    "blurb": "An AI-powered school ecosystem: a school website fused with a complete school management system for students, teachers, and academics.",
     "highlights": [
       "AI assistant built on OpenRouter running the DeepSeek Flash model",
       "School management covering students, teachers, schedules, and grades",
@@ -27,7 +27,7 @@
       "year": "2026",
       "color": "card--pink",
       "pattern": "pattern-stripes-pastel",
-      "blurb": "A coding learning app for kids aged 7–12 — interactive tracks, quizzes, a playground, stars, and badges.",
+      "blurb": "A coding learning app for kids aged 7–12, with interactive tracks, quizzes, a playground, stars, and badges.",
       "tags": ["Vue", "TypeScript", "Vite"]
     },
     {
@@ -35,7 +35,7 @@
       "year": "2026",
       "color": "card--lavender",
       "pattern": "pattern-diagonal",
-      "blurb": "An app for schools to monitor students' mental health and development — daily journals, AI consultations, and teacher dashboards.",
+      "blurb": "An app for schools to monitor students' mental health and development, with daily journals, AI consultations, and teacher dashboards.",
       "tags": ["React", "TypeScript", "Vite", "Tailwind"]
     },
     {
@@ -59,7 +59,7 @@
       "year": "2024",
       "color": "card--lavender",
       "pattern": "pattern-diagonal",
-      "blurb": "UI/UX design for a hospital platform — appointments, patient records, and care.",
+      "blurb": "UI/UX design for a hospital platform covering appointments, patient records, and care.",
       "tags": ["Figma", "Framer"]
     },
     {

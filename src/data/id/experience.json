@@ -10,7 +10,7 @@
     {
       "role": "Ketua Tim",
       "org": "Proyek Kompetisi",
-      "period": "2024 — 2026",
+      "period": "2024 - 2026",
       "color": "card--pink",
       "dot": "bg--pink",
       "points": [
@@ -22,7 +22,7 @@
     {
       "role": "Peserta PKL",
       "org": "PT Sampul Kreativ Technology",
-      "period": "2026 — 2027",
+      "period": "2026 - 2027",
       "color": "card--peach",
       "dot": "bg--peach",
       "points": [
@@ -38,19 +38,19 @@
       "color": "card--sky",
       "dot": "bg--sky",
       "points": [
-        "Meraih juara 1 dengan proyek StudNow — platform forum belajar.",
+        "Meraih juara 1 dengan proyek StudNow, platform forum belajar.",
         "Mengembangkan aplikasi dengan SPAJS, Tailwind, dan CSS3."
       ]
     },
     {
-      "role": "Quarter Final — 26 Besar",
+      "role": "Quarter Final - 26 Besar",
       "org": "JHIC 2026",
       "period": "2026",
       "color": "card--mint",
       "dot": "bg--mint",
       "points": [
-        "Melaju hingga Quarter Final — 26 besar di ajang JHIC 2026.",
-        "Membawa proyek Nexxa Ecosystem — website sekolah berbasis AI dan manajemen sekolah."
+        "Melaju hingga Quarter Final (26 besar) di ajang JHIC 2026.",
+        "Membawa proyek Nexxa Ecosystem, website sekolah berbasis AI dan manajemen sekolah."
       ]
     },
     {

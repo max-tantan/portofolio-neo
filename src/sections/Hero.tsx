@@ -119,7 +119,6 @@ export function Hero({ ready }: { ready: boolean }) {
       <div className="hero__main">
         <motion.div className="hero__copy" variants={stagger}>
           <motion.p className="hero__eyebrow" variants={fadeUp}>
-            <span className="hero__eyebrow-dot" aria-hidden="true" />
             {hero.section.eyebrow}
           </motion.p>
           <motion.h1 className="hero__title" variants={fadeUp}>
@@ -161,16 +160,18 @@ export function Hero({ ready }: { ready: boolean }) {
         </motion.div>
       </div>
 
-      <motion.ul className="hero__stats" variants={stagger}>
-        {hero.stats.map((stat) => (
-          <motion.li key={stat.label} variants={pop}>
-            <strong>
-              <CountUp value={stat.value} />
-            </strong>
-            <span>{stat.label}</span>
-          </motion.li>
-        ))}
-      </motion.ul>
+      {hero.stats.length > 0 && (
+        <motion.ul className="hero__stats" variants={stagger}>
+          {hero.stats.map((stat) => (
+            <motion.li key={stat.label} variants={pop}>
+              <strong>
+                <CountUp value={stat.value} />
+              </strong>
+              <span>{stat.label}</span>
+            </motion.li>
+          ))}
+        </motion.ul>
+      )}
     </motion.section>
   )
 }
